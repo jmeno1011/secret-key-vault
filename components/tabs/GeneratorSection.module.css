@@ -4,25 +4,101 @@
   gap: 20px;
 }
 
-.presetList {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
+.typeTabs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.6rem;
 }
 
-.presetButton {
-  padding: 5px 13px;
-  border: 1px solid rgba(0, 245, 255, 0.27);
-  border-radius: 20px;
+.typeTab {
+  min-height: 42px;
+  border: 1px solid rgba(0, 245, 255, 0.18);
+  border-radius: 8px;
   background: rgba(0, 245, 255, 0.05);
-  color: #00f5ff;
-  font-family: inherit;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-shadow: 0 0 6px #00f5ff;
+  color: rgba(255, 255, 255, 0.76);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
   cursor: pointer;
-  transition: all 0.18s;
+}
+
+.typeTabActive {
+  border-color: #00f5ff;
+  background: rgba(0, 245, 255, 0.14);
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(0, 245, 255, 0.2);
+}
+
+.infoPanel,
+.providerNotice,
+.dotenvPreview {
+  border: 1px solid rgba(0, 245, 255, 0.14);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 1rem;
+}
+
+.infoPanel {
+  display: grid;
+  gap: 1rem;
+}
+
+.infoPanel p {
+  margin: 0.35rem 0 0;
+  color: rgba(255, 255, 255, 0.76);
+  line-height: 1.55;
+}
+
+.metaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+}
+
+.metaGrid div {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.metaGrid span,
+.dotenvPreview span {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.metaGrid strong {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.warning {
+  border-left: 3px solid #ffe600;
+  padding-left: 0.8rem;
+  color: #ffe600;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.providerNotice {
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.55;
+}
+
+.dotenvPreview {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0.6rem 0 0.7rem;
+}
+
+.dotenvPreview code {
+  overflow-wrap: anywhere;
+  color: #00ff9d;
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.85rem;
 }
 
 .controlsGrid {
@@ -94,4 +170,17 @@
   position: absolute;
   top: 8px;
   right: 8px;
+}
+
+@media (max-width: 640px) {
+  .controlsGrid,
+  .envGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .panelHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
 }
