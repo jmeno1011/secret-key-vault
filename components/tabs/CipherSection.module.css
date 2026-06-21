@@ -1,0 +1,125 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.methodInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.infoIcon {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.infoLabel {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.infoDescription {
+  margin-top: 3px;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.passphraseWrap {
+  position: relative;
+}
+
+.passphraseInput {
+  padding-right: 44px;
+  font-family: inherit;
+}
+
+.passphraseInput:focus {
+  border-color: #ffe600;
+  box-shadow: 0 0 12px rgba(255, 230, 0, 0.27);
+}
+
+.showPassButton {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  border: none;
+  background: none;
+  color: #ffe600;
+  font-size: 16px;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.error {
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 45, 120, 0.27);
+  border-radius: 8px;
+  background: rgba(255, 45, 85, 0.08);
+  color: #ff2d78;
+  font-size: 13px;
+  text-shadow: 0 0 6px #ff2d78;
+}
+
+.outputHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.cyanInfo {
+  border: 1px solid rgba(0, 245, 255, 0.19);
+  background: rgba(0, 245, 255, 0.04);
+}
+
+.cyanText {
+  color: #00f5ff;
+  text-shadow: 0 0 6px #00f5ff;
+}
+
+.purpleInfo {
+  border: 1px solid rgba(191, 95, 255, 0.19);
+  background: rgba(191, 95, 255, 0.04);
+}
+
+.purpleText {
+  color: #bf5fff;
+  text-shadow: 0 0 6px #bf5fff;
+}
+
+.pinkInfo {
+  border: 1px solid rgba(255, 45, 120, 0.19);
+  background: rgba(255, 45, 120, 0.04);
+}
+
+.pinkText {
+  color: #ff2d78;
+  text-shadow: 0 0 6px #ff2d78;
+}
+
+.greenInfo {
+  border: 1px solid rgba(0, 255, 157, 0.19);
+  background: rgba(0, 255, 157, 0.04);
+}
+
+.greenText {
+  color: #00ff9d;
+  text-shadow: 0 0 6px #00ff9d;
+}
+
+.yellowInfo {
+  border: 1px solid rgba(255, 230, 0, 0.19);
+  background: rgba(255, 230, 0, 0.04);
+}
+
+.yellowText {
+  color: #ffe600;
+  text-shadow: 0 0 6px #ffe600;
+}

@@ -1,0 +1,97 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.presetList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.presetButton {
+  padding: 5px 13px;
+  border: 1px solid rgba(0, 245, 255, 0.27);
+  border-radius: 20px;
+  background: rgba(0, 245, 255, 0.05);
+  color: #00f5ff;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 6px #00f5ff;
+  cursor: pointer;
+  transition: all 0.18s;
+}
+
+.controlsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.lengthValue {
+  color: #ffe600;
+  text-shadow: 0 0 8px #ffe600;
+}
+
+.range {
+  width: 100%;
+  margin-top: 8px;
+  accent-color: #00f5ff;
+}
+
+.keyPanel {
+  padding: 16px;
+  border: 1px solid rgba(0, 245, 255, 0.19);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.6);
+  box-shadow: inset 0 0 30px rgba(0, 245, 255, 0.03), 0 0 20px rgba(0, 245, 255, 0.09);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 8px;
+}
+
+.keyDisplay {
+  padding: 4px 0;
+  color: #00f5ff;
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  line-height: 1.8;
+  word-break: break-all;
+  text-shadow: 0 0 8px rgba(0, 245, 255, 0.53);
+  transition: color 0.3s;
+}
+
+.animating {
+  color: #ffe600;
+  text-shadow: 0 0 8px rgba(255, 230, 0, 0.53);
+}
+
+.envGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.copyField {
+  position: relative;
+}
+
+.copyOverlay {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}

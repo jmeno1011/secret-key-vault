@@ -1,0 +1,93 @@
+.page {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #050510;
+  color: #e2e8f0;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+}
+
+.vignette {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 50%, transparent 40%, rgba(5, 5, 16, 0.7) 100%);
+}
+
+.shell {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 36px 18px 60px;
+}
+
+.header {
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 5px 16px;
+  border: 1px solid rgba(0, 245, 255, 0.19);
+  border-radius: 999px;
+  background: rgba(0, 245, 255, 0.06);
+  color: #00f5ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-shadow: 0 0 8px #00f5ff;
+  text-transform: uppercase;
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.09);
+}
+
+.statusDot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #00ff9d;
+  box-shadow: 0 0 8px #00ff9d;
+  animation: pulse 1.5s infinite;
+}
+
+.title {
+  margin: 0 0 12px;
+  background: linear-gradient(135deg, #fff 0%, #00f5ff 45%, #bf5fff 100%);
+  font-size: clamp(30px, 6vw, 52px);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  filter: drop-shadow(0 0 30px rgba(0, 245, 255, 0.27));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  max-width: 420px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.tabs {
+  margin-bottom: 20px;
+}
+
+.cardIconText {
+  font-size: 16px;
+}
+
+.footer {
+  margin-top: 28px;
+  color: rgba(255, 255, 255, 0.18);
+  font-size: 11px;
+  line-height: 2;
+  letter-spacing: 0.06em;
+  text-align: center;
+}

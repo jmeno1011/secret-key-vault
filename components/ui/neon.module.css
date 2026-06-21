@@ -1,0 +1,436 @@
+.glowText {
+  color: var(--neon-color);
+  font-size: var(--glow-size);
+  font-weight: var(--glow-weight);
+  text-shadow: 0 0 8px var(--neon-color-cc), 0 0 20px var(--neon-color-66);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.04em;
+}
+
+.btnMd {
+  padding: 12px 28px;
+  font-size: 14px;
+}
+
+.btnSm {
+  padding: 6px 14px;
+  font-size: 12px;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(0, 245, 255, 0.2);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #00f5ff;
+  font-size: 13px;
+  font-family: "JetBrains Mono", monospace;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input:focus {
+  border-color: #00f5ff;
+  box-shadow: 0 0 12px rgba(0, 245, 255, 0.27);
+}
+
+.textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.select {
+  cursor: pointer;
+  appearance: none;
+  font-family: inherit;
+  color: #00f5ff;
+}
+
+.select option {
+  background: #080818;
+}
+
+.label {
+  margin-bottom: 7px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.card {
+  overflow: hidden;
+  border-radius: 16px;
+  background: rgba(10, 10, 30, 0.85);
+  backdrop-filter: blur(20px);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+}
+
+.cardIcon {
+  filter: drop-shadow(0 0 6px currentColor);
+}
+
+.cardIconText {
+  font-size: 16px;
+}
+
+.cardTitle {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.cardBody {
+  padding: 22px;
+}
+
+.copyBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.06em;
+}
+
+.strengthRoot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.strengthBars {
+  display: flex;
+  flex: 1;
+  gap: 4px;
+}
+
+.strengthBar {
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.06);
+  transition: all 0.3s;
+}
+
+.strengthLabel {
+  min-width: 58px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.ticker {
+  overflow: hidden;
+  padding: 6px 0;
+  color: rgba(0, 245, 255, 0.25);
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.segmented {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.segmentedCompact {
+  padding: 3px;
+  border-radius: 10px;
+}
+
+.segmentBtn {
+  flex: 1;
+  padding: 10px 8px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.25);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.segmentedCompact .segmentBtn {
+  padding: 9px 8px;
+  border-radius: 8px;
+  letter-spacing: 0.1em;
+}
+
+.cyan {
+  --neon-color: #00f5ff;
+  --neon-color-cc: rgba(0, 245, 255, 0.8);
+  --neon-color-66: rgba(0, 245, 255, 0.4);
+  --neon-color-88: rgba(0, 245, 255, 0.53);
+  --neon-color-60: rgba(0, 245, 255, 0.38);
+  --neon-color-55: rgba(0, 245, 255, 0.33);
+  --neon-color-44: rgba(0, 245, 255, 0.27);
+  --neon-color-33: rgba(0, 245, 255, 0.2);
+  --neon-color-30: rgba(0, 245, 255, 0.19);
+  --neon-color-28: rgba(0, 245, 255, 0.16);
+  --neon-color-22: rgba(0, 245, 255, 0.13);
+  --neon-color-20: rgba(0, 245, 255, 0.13);
+  --neon-color-18: rgba(0, 245, 255, 0.09);
+  --neon-color-15: rgba(0, 245, 255, 0.08);
+  --neon-color-11: rgba(0, 245, 255, 0.07);
+  --neon-color-10: rgba(0, 245, 255, 0.06);
+  --neon-color-08: rgba(0, 245, 255, 0.03);
+}
+
+.purple {
+  --neon-color: #bf5fff;
+  --neon-color-cc: rgba(191, 95, 255, 0.8);
+  --neon-color-66: rgba(191, 95, 255, 0.4);
+  --neon-color-88: rgba(191, 95, 255, 0.53);
+  --neon-color-60: rgba(191, 95, 255, 0.38);
+  --neon-color-55: rgba(191, 95, 255, 0.33);
+  --neon-color-44: rgba(191, 95, 255, 0.27);
+  --neon-color-33: rgba(191, 95, 255, 0.2);
+  --neon-color-30: rgba(191, 95, 255, 0.19);
+  --neon-color-28: rgba(191, 95, 255, 0.16);
+  --neon-color-22: rgba(191, 95, 255, 0.13);
+  --neon-color-20: rgba(191, 95, 255, 0.13);
+  --neon-color-18: rgba(191, 95, 255, 0.09);
+  --neon-color-15: rgba(191, 95, 255, 0.08);
+  --neon-color-11: rgba(191, 95, 255, 0.07);
+  --neon-color-10: rgba(191, 95, 255, 0.06);
+  --neon-color-08: rgba(191, 95, 255, 0.03);
+}
+
+.pink {
+  --neon-color: #ff2d78;
+  --neon-color-cc: rgba(255, 45, 120, 0.8);
+  --neon-color-66: rgba(255, 45, 120, 0.4);
+  --neon-color-88: rgba(255, 45, 120, 0.53);
+  --neon-color-60: rgba(255, 45, 120, 0.38);
+  --neon-color-55: rgba(255, 45, 120, 0.33);
+  --neon-color-44: rgba(255, 45, 120, 0.27);
+  --neon-color-33: rgba(255, 45, 120, 0.2);
+  --neon-color-30: rgba(255, 45, 120, 0.19);
+  --neon-color-28: rgba(255, 45, 120, 0.16);
+  --neon-color-22: rgba(255, 45, 120, 0.13);
+  --neon-color-20: rgba(255, 45, 120, 0.13);
+  --neon-color-18: rgba(255, 45, 120, 0.09);
+  --neon-color-15: rgba(255, 45, 120, 0.08);
+  --neon-color-11: rgba(255, 45, 120, 0.07);
+  --neon-color-10: rgba(255, 45, 120, 0.06);
+  --neon-color-08: rgba(255, 45, 120, 0.03);
+}
+
+.green {
+  --neon-color: #00ff9d;
+  --neon-color-cc: rgba(0, 255, 157, 0.8);
+  --neon-color-66: rgba(0, 255, 157, 0.4);
+  --neon-color-88: rgba(0, 255, 157, 0.53);
+  --neon-color-60: rgba(0, 255, 157, 0.38);
+  --neon-color-55: rgba(0, 255, 157, 0.33);
+  --neon-color-44: rgba(0, 255, 157, 0.27);
+  --neon-color-33: rgba(0, 255, 157, 0.2);
+  --neon-color-30: rgba(0, 255, 157, 0.19);
+  --neon-color-28: rgba(0, 255, 157, 0.16);
+  --neon-color-22: rgba(0, 255, 157, 0.13);
+  --neon-color-20: rgba(0, 255, 157, 0.13);
+  --neon-color-18: rgba(0, 255, 157, 0.09);
+  --neon-color-15: rgba(0, 255, 157, 0.08);
+  --neon-color-11: rgba(0, 255, 157, 0.07);
+  --neon-color-10: rgba(0, 255, 157, 0.06);
+  --neon-color-08: rgba(0, 255, 157, 0.03);
+}
+
+.yellow {
+  --neon-color: #ffe600;
+  --neon-color-cc: rgba(255, 230, 0, 0.8);
+  --neon-color-66: rgba(255, 230, 0, 0.4);
+  --neon-color-88: rgba(255, 230, 0, 0.53);
+  --neon-color-60: rgba(255, 230, 0, 0.38);
+  --neon-color-55: rgba(255, 230, 0, 0.33);
+  --neon-color-44: rgba(255, 230, 0, 0.27);
+  --neon-color-33: rgba(255, 230, 0, 0.2);
+  --neon-color-30: rgba(255, 230, 0, 0.19);
+  --neon-color-28: rgba(255, 230, 0, 0.16);
+  --neon-color-22: rgba(255, 230, 0, 0.13);
+  --neon-color-20: rgba(255, 230, 0, 0.13);
+  --neon-color-18: rgba(255, 230, 0, 0.09);
+  --neon-color-15: rgba(255, 230, 0, 0.08);
+  --neon-color-11: rgba(255, 230, 0, 0.07);
+  --neon-color-10: rgba(255, 230, 0, 0.06);
+  --neon-color-08: rgba(255, 230, 0, 0.03);
+}
+
+.orange {
+  --neon-color: #ff9a3c;
+  --neon-color-cc: rgba(255, 154, 60, 0.8);
+  --neon-color-66: rgba(255, 154, 60, 0.4);
+  --neon-color-88: rgba(255, 154, 60, 0.53);
+  --neon-color-60: rgba(255, 154, 60, 0.38);
+  --neon-color-55: rgba(255, 154, 60, 0.33);
+  --neon-color-44: rgba(255, 154, 60, 0.27);
+  --neon-color-33: rgba(255, 154, 60, 0.2);
+  --neon-color-30: rgba(255, 154, 60, 0.19);
+  --neon-color-28: rgba(255, 154, 60, 0.16);
+  --neon-color-22: rgba(255, 154, 60, 0.13);
+  --neon-color-20: rgba(255, 154, 60, 0.13);
+  --neon-color-18: rgba(255, 154, 60, 0.09);
+  --neon-color-15: rgba(255, 154, 60, 0.08);
+  --neon-color-11: rgba(255, 154, 60, 0.07);
+  --neon-color-10: rgba(255, 154, 60, 0.06);
+  --neon-color-08: rgba(255, 154, 60, 0.03);
+}
+
+.btn,
+.copyBtn {
+  background: linear-gradient(135deg, var(--neon-color-22), var(--neon-color-11));
+  border: 1px solid var(--neon-color-88);
+  color: var(--neon-color);
+  box-shadow: 0 0 16px var(--neon-color-44), inset 0 0 16px var(--neon-color-08);
+  text-shadow: 0 0 8px var(--neon-color);
+}
+
+.copyBtn {
+  background: var(--neon-color-15);
+  border-color: var(--neon-color-55);
+  box-shadow: 0 0 8px var(--neon-color-33);
+  text-shadow: 0 0 6px var(--neon-color);
+}
+
+.label {
+  color: var(--neon-color);
+  text-shadow: 0 0 6px var(--neon-color-88);
+}
+
+.card {
+  border: 1px solid var(--neon-color-30);
+  box-shadow: 0 0 32px var(--neon-color-18), 0 0 80px var(--neon-color-08);
+}
+
+.cardHeader {
+  border-bottom: 1px solid var(--neon-color-20);
+  background: linear-gradient(90deg, var(--neon-color-10), transparent);
+}
+
+.cardIcon,
+.cardTitle {
+  color: var(--neon-color);
+  text-shadow: 0 0 10px var(--neon-color);
+}
+
+.statusDot {
+  background: var(--neon-color);
+  box-shadow: 0 0 8px var(--neon-color);
+}
+
+.segmentActive {
+  border-color: var(--neon-color-60);
+  background: var(--neon-color-18);
+  color: var(--neon-color);
+  text-shadow: 0 0 10px var(--neon-color);
+  box-shadow: 0 0 18px var(--neon-color-30), inset 0 0 12px var(--neon-color-10);
+}
+
+.segmentedCompact .segmentActive {
+  box-shadow: 0 0 16px var(--neon-color-28);
+}
+
+.score1 {
+  color: #ff2d55;
+  text-shadow: 0 0 8px rgba(255, 45, 85, 0.6);
+}
+
+.score2 {
+  color: #ff9500;
+  text-shadow: 0 0 8px rgba(255, 149, 0, 0.6);
+}
+
+.score3 {
+  color: #ffd60a;
+  text-shadow: 0 0 8px rgba(255, 214, 10, 0.6);
+}
+
+.score4 {
+  color: #30d158;
+  text-shadow: 0 0 8px rgba(48, 209, 88, 0.6);
+}
+
+.score5 {
+  color: #00d4ff;
+  text-shadow: 0 0 8px rgba(0, 212, 255, 0.6);
+}
+
+.score1.strengthBar {
+  background: #ff2d55;
+  box-shadow: 0 0 8px rgba(255, 45, 85, 0.6);
+}
+
+.score2.strengthBar {
+  background: #ff9500;
+  box-shadow: 0 0 8px rgba(255, 149, 0, 0.6);
+}
+
+.score3.strengthBar {
+  background: #ffd60a;
+  box-shadow: 0 0 8px rgba(255, 214, 10, 0.6);
+}
+
+.score4.strengthBar {
+  background: #30d158;
+  box-shadow: 0 0 8px rgba(48, 209, 88, 0.6);
+}
+
+.score5.strengthBar {
+  background: #00d4ff;
+  box-shadow: 0 0 8px rgba(0, 212, 255, 0.6);
+}
