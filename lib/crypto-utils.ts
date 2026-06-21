@@ -137,6 +137,21 @@ export const N = {
   border: "rgba(0,245,255,0.12)",
 } as const;
 
+export function normalizeEnvName(name: string): string {
+  const normalized = name
+    .trim()
+    .replace(/([a-z])([A-Z])/g, "$1_$2")
+    .replace(/[^A-Za-z0-9]+/g, "_")
+    .replace(/^_+|_+$/g, "")
+    .toUpperCase();
+
+  return normalized || "SECRET_KEY";
+}
+
+export function formatEnvExample(name: string, value: string): string {
+  return `${normalizeEnvName(name)}="${value}"`;
+}
+
 export const ENV_TEMPLATES = {
   dotenv: (key: string, name?: string) => `# .env\n${name || "SECRET_KEY"}="${key}"`,
   shell: (key: string, name?: string) => `export ${name || "SECRET_KEY"}="${key}"`,

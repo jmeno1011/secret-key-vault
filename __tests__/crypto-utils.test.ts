@@ -1,15 +1,16 @@
 import { describe, expect, it } from "vitest";
 import {
   ENV_TEMPLATES,
+  base64ToXor,
   decryptAES,
   encryptAES,
+  formatEnvExample,
   fromBase64,
   generateRandom,
   rot13,
   strengthScore,
   toBase64,
   xorToBase64,
-  base64ToXor,
 } from "../lib/crypto-utils";
 
 describe("crypto utilities", () => {
@@ -62,5 +63,10 @@ describe("crypto utilities", () => {
 
   it("formats dotenv exports", () => {
     expect(ENV_TEMPLATES.dotenv("abc123", "API_KEY")).toBe('# .env\nAPI_KEY="abc123"');
+  });
+
+  it("formats .env.local examples with safe variable names", () => {
+    expect(formatEnvExample("jwt secret", "abc123")).toBe('JWT_SECRET="abc123"');
+    expect(formatEnvExample("OPENAI_API_KEY", "sk-example")).toBe('OPENAI_API_KEY="sk-example"');
   });
 });
