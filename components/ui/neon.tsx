@@ -1,11 +1,13 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useMemo, useState } from "react";
 import type { ReactNode } from "react";
 import { N, S_LABELS, strengthScore } from "../../lib/crypto-utils";
 import styles from "./neon.module.css";
 
 type NeonColor = "cyan" | "purple" | "pink" | "green" | "yellow" | "orange";
+
+const TICKER_CHARS = "0123456789ABCDEFabcdefghijklmnop!@#$%";
 
 function cn(...classes: Array<string | false | null | undefined>) {
   return classes.filter(Boolean).join(" ");
@@ -201,21 +203,12 @@ export function StrengthBar({ value }: { value: string }) {
 }
 
 export function KeyTicker() {
-  const chars = "0123456789ABCDEFabcdefghijklmnop!@#$%";
-  const [ticks, setTicks] = useState(() =>
-    Array.from({ length: 32 }, () => chars[Math.floor(Math.random() * chars.length)]),
+  const ticks = useMemo(
+    () => Array.from({ length: 32 }, () => TICKER_CHARS[Math.floor(Math.random() * TICKER_CHARS.length)]).join(""),
+    [],
   );
 
-  useEffect(() => {
-    const id = setInterval(() => {
-      setTicks((prev) =>
-        prev.map((char) => (Math.random() > 0.85 ? chars[Math.floor(Math.random() * chars.length)] : char)),
-      );
-    }, 120);
-    return () => clearInterval(id);
-  }, []);
-
-  return <div className={styles.ticker}>{ticks.join("")}</div>;
+  return <div className={styles.ticker}>{ticks}</div>;
 }
 
 export function SegmentedControl<T extends string>({
