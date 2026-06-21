@@ -1,0 +1,63 @@
+.root {
+  display: grid;
+  gap: 1rem;
+}
+
+.topicTabs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.6rem;
+}
+
+.topicTab {
+  min-height: 42px;
+  border: 1px solid rgba(191, 95, 255, 0.22);
+  border-radius: 8px;
+  background: rgba(191, 95, 255, 0.07);
+  color: rgba(255, 255, 255, 0.76);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+.topicTabActive {
+  border-color: #bf5fff;
+  background: rgba(191, 95, 255, 0.16);
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(191, 95, 255, 0.22);
+}
+
+.lesson {
+  display: grid;
+  gap: 1rem;
+}
+
+.lesson h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+  letter-spacing: 0;
+}
+
+.lesson p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.65;
+}
+
+.example,
+.rule {
+  border: 1px solid rgba(191, 95, 255, 0.18);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 1rem;
+}
+
+.rule strong {
+  display: block;
+  margin-top: 0.35rem;
+  color: #00ff9d;
+  line-height: 1.55;
+}

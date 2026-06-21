@@ -3,9 +3,9 @@
 import { useState } from "react";
 import { AppTabs, type AppTab } from "../components/layout/AppTabs";
 import { NeonGrid } from "../components/layout/NeonGrid";
-import { CipherSection } from "../components/tabs/CipherSection";
 import { GeneratorSection } from "../components/tabs/GeneratorSection";
-import { GuidelinesSection } from "../components/tabs/GuidelinesSection";
+import { GuideSection } from "../components/tabs/GuidelinesSection";
+import { LearningSection } from "../components/tabs/LearningSection";
 import { CardIcon, NeonCard } from "../components/ui/neon";
 import { N } from "../lib/crypto-utils";
 import styles from "./page.module.css";
@@ -29,7 +29,7 @@ export default function App() {
           <h1 className={styles.title}>SECRET KEY VAULT</h1>
 
           <p className={styles.subtitle}>
-            Generate cryptographically strong API keys · Encrypt & decrypt secrets · Follow security best practices
+            Generate safe app secrets · Learn where API keys belong · Avoid leaking credentials while vibe coding
           </p>
         </div>
 
@@ -38,24 +38,24 @@ export default function App() {
         </div>
 
         {tab === "generator" && (
-          <NeonCard color={N.cyan} title="API KEY GENERATOR" icon={<CardIcon>⚡</CardIcon>}>
+          <NeonCard color={N.cyan} title="SECRET KEY GENERATOR" icon={<CardIcon>KEY</CardIcon>}>
             <GeneratorSection />
           </NeonCard>
         )}
-        {tab === "cipher" && (
-          <NeonCard color={N.purple} title="ENCRYPT / DECRYPT" icon={<CardIcon>🔒</CardIcon>}>
-            <CipherSection />
+        {tab === "guide" && (
+          <NeonCard color={N.green} title="VIBE CODING KEY GUIDE" icon={<CardIcon>ENV</CardIcon>}>
+            <GuideSection />
           </NeonCard>
         )}
-        {tab === "guide" && (
-          <NeonCard color={N.green} title="SECURITY GUIDELINES" icon={<CardIcon>🛡</CardIcon>}>
-            <GuidelinesSection />
+        {tab === "learning" && (
+          <NeonCard color={N.purple} title="KEY & TOKEN LEARNING" icon={<CardIcon>101</CardIcon>}>
+            <LearningSection />
           </NeonCard>
         )}
 
         <div className={styles.footer}>
-          <div>Web Crypto API · AES-256-GCM · PBKDF2 · React</div>
-          <div>Built for developers who care about security</div>
+          <div>Web Crypto API · Environment Variables · Provider Keys · Secret Hygiene</div>
+          <div>Built for people learning to ship safely with AI coding tools</div>
         </div>
       </div>
     </div>

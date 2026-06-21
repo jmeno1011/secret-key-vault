@@ -1,171 +1,90 @@
 .root {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+  display: grid;
+  gap: 1rem;
 }
 
-.guide {
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.07);
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.01);
-  transition: all 0.25s;
+.topicTabs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.6rem;
 }
 
-.guideOpen.cyan {
-  border-color: rgba(0, 245, 255, 0.31);
-  background: rgba(0, 245, 255, 0.03);
-  box-shadow: 0 0 20px rgba(0, 245, 255, 0.09);
-}
-
-.guideOpen.purple {
-  border-color: rgba(191, 95, 255, 0.31);
-  background: rgba(191, 95, 255, 0.03);
-  box-shadow: 0 0 20px rgba(191, 95, 255, 0.09);
-}
-
-.guideOpen.pink {
-  border-color: rgba(255, 45, 120, 0.31);
-  background: rgba(255, 45, 120, 0.03);
-  box-shadow: 0 0 20px rgba(255, 45, 120, 0.09);
-}
-
-.guideOpen.green {
-  border-color: rgba(0, 255, 157, 0.31);
-  background: rgba(0, 255, 157, 0.03);
-  box-shadow: 0 0 20px rgba(0, 255, 157, 0.09);
-}
-
-.guideOpen.yellow {
-  border-color: rgba(255, 230, 0, 0.31);
-  background: rgba(255, 230, 0, 0.03);
-  box-shadow: 0 0 20px rgba(255, 230, 0, 0.09);
-}
-
-.guideOpen.orange {
-  border-color: rgba(255, 154, 60, 0.31);
-  background: rgba(255, 154, 60, 0.03);
-  box-shadow: 0 0 20px rgba(255, 154, 60, 0.09);
-}
-
-.button {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  width: 100%;
-  padding: 13px 16px;
-  border: none;
-  background: none;
-  font-family: inherit;
-  text-align: left;
+.topicTab {
+  min-height: 42px;
+  border: 1px solid rgba(0, 245, 255, 0.18);
+  border-radius: 8px;
+  background: rgba(0, 245, 255, 0.05);
+  color: rgba(255, 255, 255, 0.76);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
   cursor: pointer;
 }
 
-.icon {
-  font-size: 20px;
+.topicTabActive {
+  border-color: #00f5ff;
+  background: rgba(0, 245, 255, 0.14);
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(0, 245, 255, 0.2);
 }
 
-.title {
-  flex: 1;
-  color: rgba(255, 255, 255, 0.75);
-  font-size: 13px;
-  font-weight: 700;
-  transition: all 0.2s;
+.scenarioPanel {
+  display: grid;
+  gap: 1rem;
 }
 
-.arrow {
-  font-size: 18px;
-  transition: transform 0.2s;
+.scenarioPanel h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.15rem, 2vw, 1.6rem);
+  letter-spacing: 0;
 }
 
-.arrowOpen {
-  transform: rotate(90deg);
+.answerGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.85rem;
 }
 
-.content {
-  padding: 0 16px 16px 50px;
+.answerGrid section,
+.mistakes,
+.codeBox {
+  border: 1px solid rgba(0, 245, 255, 0.14);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 1rem;
 }
 
-.body {
-  margin: 0 0 12px;
-  color: rgba(255, 255, 255, 0.45);
-  font-size: 13px;
-  line-height: 1.7;
+.answerGrid p {
+  margin: 0.35rem 0 0;
+  color: rgba(255, 255, 255, 0.76);
+  line-height: 1.55;
 }
 
 .codeBox {
   position: relative;
   overflow: hidden;
-  border-radius: 8px;
-  background: rgba(0, 0, 0, 0.5);
 }
 
 .copy {
   position: absolute;
-  top: 8px;
-  right: 8px;
+  top: 0.7rem;
+  right: 0.7rem;
 }
 
 .code {
   margin: 0;
-  padding: 12px 14px;
-  font-family: "JetBrains Mono", monospace;
-  font-size: 12px;
-  line-height: 1.7;
-  white-space: pre-wrap;
-  word-break: break-all;
-}
-
-.cyan {
-  color: #00f5ff;
-  text-shadow: 0 0 6px #00f5ff;
-}
-
-.purple {
-  color: #bf5fff;
-  text-shadow: 0 0 6px #bf5fff;
-}
-
-.pink {
-  color: #ff2d78;
-  text-shadow: 0 0 6px #ff2d78;
-}
-
-.green {
+  padding-right: 4.5rem;
+  overflow-x: auto;
   color: #00ff9d;
-  text-shadow: 0 0 6px #00ff9d;
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.86rem;
 }
 
-.yellow {
-  color: #ffe600;
-  text-shadow: 0 0 6px #ffe600;
-}
-
-.orange {
-  color: #ff9a3c;
-  text-shadow: 0 0 6px #ff9a3c;
-}
-
-.cyanBorder {
-  border: 1px solid rgba(0, 245, 255, 0.15);
-}
-
-.purpleBorder {
-  border: 1px solid rgba(191, 95, 255, 0.15);
-}
-
-.pinkBorder {
-  border: 1px solid rgba(255, 45, 120, 0.15);
-}
-
-.greenBorder {
-  border: 1px solid rgba(0, 255, 157, 0.15);
-}
-
-.yellowBorder {
-  border: 1px solid rgba(255, 230, 0, 0.15);
-}
-
-.orangeBorder {
-  border: 1px solid rgba(255, 154, 60, 0.15);
+.mistakes ul {
+  margin: 0.45rem 0 0;
+  padding-left: 1.1rem;
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.6;
 }
