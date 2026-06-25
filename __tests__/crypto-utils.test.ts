@@ -8,6 +8,7 @@ import {
   fromBase64,
   generateRandom,
   rot13,
+  scramblePreview,
   strengthScore,
   toBase64,
   xorToBase64,
@@ -25,6 +26,13 @@ describe("crypto utilities", () => {
     const key = generateRandom("uuid", 36);
 
     expect(key).toMatch(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/);
+  });
+
+  it("generates scramble previews without exposing component-local state", () => {
+    const preview = scramblePreview(24);
+
+    expect(preview).toHaveLength(24);
+    expect(preview).toMatch(/^[0-9A-Za-z!@#$]+$/);
   });
 
   it("scores stronger secrets higher than weak secrets", () => {

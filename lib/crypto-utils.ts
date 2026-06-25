@@ -7,6 +7,8 @@ export const ALPHABETS: Record<Exclude<KeyFormat, "uuid">, string> = {
   base64url: "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_",
 };
 
+const SCRAMBLE_CHARS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!@#$";
+
 export function generateRandom(type: KeyFormat, length: number): string {
   if (type === "uuid") return globalThis.crypto.randomUUID();
 
@@ -16,6 +18,10 @@ export function generateRandom(type: KeyFormat, length: number): string {
   return Array.from(arr)
     .map((byte) => alpha[byte % alpha.length])
     .join("");
+}
+
+export function scramblePreview(length: number): string {
+  return Array.from({ length }, () => SCRAMBLE_CHARS[Math.floor(Math.random() * SCRAMBLE_CHARS.length)]).join("");
 }
 
 async function deriveKey(password: string, salt: Uint8Array): Promise<CryptoKey> {

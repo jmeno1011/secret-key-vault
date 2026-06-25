@@ -2,7 +2,7 @@
 
 import { useMemo, useRef, useState } from "react";
 import { GENERATOR_KEY_TYPES } from "../../lib/key-content";
-import { ENV_TEMPLATES, N, formatEnvExample, generateRandom, type KeyFormat } from "../../lib/crypto-utils";
+import { ENV_TEMPLATES, N, formatEnvExample, generateRandom, scramblePreview, type KeyFormat } from "../../lib/crypto-utils";
 import { CopyBtn, KeyTicker, NInput, NLabel, NSelect, NTextarea, NeonBtn, StrengthBar } from "../ui/neon";
 import styles from "./GeneratorSection.module.css";
 
@@ -30,7 +30,6 @@ export function GeneratorSection() {
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   const scramble = (final: string) => {
-    const chars = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!@#$";
     let count = 0;
     if (intervalRef.current) clearInterval(intervalRef.current);
     intervalRef.current = setInterval(() => {
@@ -40,7 +39,7 @@ export function GeneratorSection() {
         setAnimating(false);
         return;
       }
-      setKey(Array.from({ length: final.length }, () => chars[Math.floor(Math.random() * chars.length)]).join(""));
+      setKey(scramblePreview(final.length));
       count += 1;
     }, 50);
   };
